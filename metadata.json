@@ -1,0 +1,6 @@
+{
+  "name": "Malkeet Tour & Travel",
+  "description": "Premium Delhi taxi service, Innova booking, Tempo Traveller rentals, airport transfers, and outstation chauffeur travel across North India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
